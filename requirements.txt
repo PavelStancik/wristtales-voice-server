@@ -6,7 +6,7 @@
 mlx-audio==0.4.7          # serves Higgs Audio v3 natively; no port needed
 mlx==0.32.0
 transformers==5.25.0
-huggingface_hub==1.27.0
+huggingface_hub==2.9.0
 
 # torch is NOT used for inference — mlx does that. It is needed only to load
 # the audio codec weights, which ship as PyTorch tensors. It is the single
